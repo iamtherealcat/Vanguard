@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64"><Configuration>Debug</Configuration><Platform>x64</Platform></ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64"><Configuration>Release</Configuration><Platform>x64</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{CF9366EE-88AC-54F8-9BC4-4D9DD7A2766D}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectName>Vangaurd</ProjectName>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Debug'">true</UseDebugLibraries>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Release'">false</UseDebugLibraries>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="PropertySheets">
+    <Import Project="settings\Project.props" />
+  </ImportGroup>
+  <ItemGroup>
+    <None Include="data\fonts\fa-solid-900.ttf" />
+    <None Include="data\fonts\FontAwesome-LICENSE.txt" />
+    <None Include="data\fonts\Inter-685.ttf" />
+    <None Include="data\fonts\Inter-Black.ttf" />
+    <None Include="data\fonts\Inter-Medium.ttf" />
+    <None Include="data\fonts\Inter-OFL.txt" />
+    <None Include="data\fonts\Inter-Regular.ttf" />
+    <None Include="..\thirdparty\imgui\LICENSE.txt" />
+    <None Include="settings\Project.props" />
+    <None Include="..\README.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="helpers\render.cpp" />
+    <ClCompile Include="helpers\detail.cpp" />
+    <ClCompile Include="helpers\library.cpp" />
+    <ClCompile Include="gui.cpp" />
+    <ClCompile Include="helpers\options.cpp" />
+    <ClCompile Include="helpers\signin.cpp" />
+    <ClCompile Include="widgets\art.cpp" />
+    <ClCompile Include="widgets\paint.cpp" />
+    <ClCompile Include="tests\replay.cpp" />
+    <ClCompile Include="..\thirdparty\imgui\imgui.cpp" />
+    <ClCompile Include="..\thirdparty\imgui\imgui_draw.cpp" />
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_dx11.cpp" />
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_win32.cpp" />
+    <ClCompile Include="..\thirdparty\imgui\imgui_tables.cpp" />
+    <ClCompile Include="..\thirdparty\imgui\imgui_widgets.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="headers\glass.hpp" />
+    <ClInclude Include="headers\render.hpp" />
+    <ClInclude Include="headers\loader.hpp" />
+    <ClInclude Include="headers\paint.hpp" />
+    <ClInclude Include="tests\input.hpp" />
+    <ClInclude Include="..\thirdparty\imgui\imconfig.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_dx11.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_win32.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_internal.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_rectpack.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_textedit.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_truetype.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="data\fonts.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>
